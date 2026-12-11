@@ -1,0 +1,21 @@
+{
+  "name": "@jobstream/shared",
+  "version": "1.0.0",
+  "description": "Jobstream shared code: job types and the Redis priority queue",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc -p ."
+  },
+  "author": "Khushee21",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@upstash/redis": "^1.35.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "typescript": "5.7"
+  },
+  "private": true
+}

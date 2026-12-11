@@ -1,0 +1,19 @@
+{
+  "name": "jobstream",
+  "private": true,
+  "description": "Priority job queue on Redis: producer, worker pool and live dashboard",
+  "workspaces": [
+    "shared",
+    "producer",
+    "worker",
+    "dashboard"
+  ],
+  "scripts": {
+    "build:shared": "npm run build -w @jobstream/shared",
+    "build": "npm run build:shared && npm run build -w @jobstream/producer -w @jobstream/worker -w @jobstream/dashboard",
+    "dev:producer": "npm run build:shared && npm run dev -w @jobstream/producer",
+    "dev:worker": "npm run build:shared && npm run dev -w @jobstream/worker",
+    "dev:dashboard": "npm run dev -w @jobstream/dashboard",
+    "lint": "npm run lint -w @jobstream/dashboard"
+  }
+}

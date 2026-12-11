@@ -1,0 +1,29 @@
+{
+  "name": "@jobstream/worker",
+  "version": "1.0.0",
+  "description": "Jobstream worker: pool of child processes consuming jobs by priority",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p .",
+    "start": "node dist/index.js",
+    "dev": "tsc -p . && nodemon dist/index.js"
+  },
+  "keywords": [],
+  "author": "Khushee21",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@jobstream/shared": "*",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14",
+    "typescript": "5.7"
+  },
+  "private": true
+}
